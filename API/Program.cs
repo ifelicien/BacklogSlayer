@@ -29,7 +29,7 @@ if (app.Environment.IsDevelopment())
 // Use CORS policy
 app.UseCors("AllowReact");
 
-app.UseHttpsRedirection();
+// app.UseHttpsRedirection();
 app.MapControllers();
 app.Run();
 

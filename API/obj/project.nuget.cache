@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "lpSwG438aWg=",
+  "dgSpecHash": "TZEgrcWX+2E=",
   "success": true,
-  "projectFilePath": "D:\\.vscode\\BacklogSlayer\\API\\API.csproj",
+  "projectFilePath": "/Users/irwinfelicien/Desktop/Coding/BacklogSlayer/API/API.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\ifeli\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
-    "C:\\Users\\ifeli\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+    "/Users/irwinfelicien/.nuget/packages/microsoft.aspnetcore.openapi/10.0.7/microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "/Users/irwinfelicien/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
   ],
   "logs": []
 }
